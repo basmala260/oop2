@@ -91,7 +91,7 @@ namespace oop2
             {
                 if (shipments[i] != null)
                 {
-                    Console.WriteLine(shipments[i].PrintShipment);
+                    shipments[i].PrintShipment();
                 }
 
             }
