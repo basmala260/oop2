@@ -9,6 +9,21 @@ namespace oop2
         private Shipment?[] shipments = new Shipment?[20];
         private string centername { get; set; }
 
+        public string CenterName
+        {
+            get
+            {
+                return centername;
+            }
+            set
+            {
+                if (!string.IsNullOrWhiteSpace(value))
+                {
+                    centername = value;
+                }
+            }
+        }
+
         public Shipment? this[int index]
         {
             get
