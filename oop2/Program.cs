@@ -1,4 +1,6 @@
-﻿namespace oop2
+﻿using System.ComponentModel;
+
+namespace oop2
 {
     internal class Program
     {
@@ -23,6 +25,16 @@
              * object uses in more than one function
              * use inheritance in classes
              */
+            #endregion
+            //==============================================================
+            #region question2_Thoretical
+             /*
+              * 1)parent:Shipment
+              * 2)child:ExpressShipment
+              * 3)trackingcode
+              * 4)any update will happen in one object(base)not all objects
+              *   reduce code 
+              */
             #endregion
         }
     }
